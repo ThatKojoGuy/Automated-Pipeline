@@ -1,0 +1,6 @@
+"transaction_id,timestamp,customer_id,amount,category"
+"TX1001,2026-08-01 10:15:00,CUST_042,150.50,Electronics"
+"TX1002,2026-08-01 11:30:00,CUST_015,,Home"
+"TX1003,2026-08-02 09:05:00,CUST_042,45.00, electronics"
+"TX1004,2026-08-02 14:22:00,CUST_088,-20.00,Apparel"
+"TX1005,2026-08-03 16:40:00,CUST_015,310.00,Home & Kitchen"
